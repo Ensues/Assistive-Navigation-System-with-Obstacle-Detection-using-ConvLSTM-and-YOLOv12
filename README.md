@@ -18,6 +18,22 @@ eluSEEdate combines data labeling, object detection, turn prediction, and mobile
 ## Purpose in system
 Provide an end-to-end pipeline that turns raw walking videos into trained models and a runnable mobile app for real-time guidance.
 
+## Highlights
+- End-to-end pipeline from raw walking video to on-device guidance.
+- ConvLSTM turn prediction paired with YOLOv12 object detection.
+- Mobile app target with on-device inference and deployable artifacts.
+- Modular folders for data prep, training, and deployment.
+
+## Project flow
+```mermaid
+flowchart TD
+	A[Raw walking videos] --> B[Data Preparation]
+	B --> C[ConvLSTM Results: train turn prediction]
+	B --> D[YOLOv12 Results: train object detection]
+	C --> E[Mobile App: package models]
+	D --> E
+```
+
 ## Contents
 - [Data Preparation/README.md](Data%20Preparation/README.md) - video processing and labeling pipeline
 - [YOLOv12 Results/README.md](YOLOv12%20Results/README.md) - object detection experiments and exports
@@ -31,6 +47,11 @@ Provide an end-to-end pipeline that turns raw walking videos into trained models
 3. Train the ConvLSTM model in [ConvLSTM Results/README.md](ConvLSTM%20Results/README.md).
 4. Run object detection work in [YOLOv12 Results/README.md](YOLOv12%20Results/README.md).
 5. Deploy or test the app using [Mobile App/README.md](Mobile%20App/README.md).
+
+## Run the demo
+1. Open [Mobile App/README.md](Mobile%20App/README.md).
+2. Follow the setup steps to run the Expo app.
+3. Use the device build workflow for on-device inference.
 
 ## Inputs and outputs
 - Inputs: raw walking videos and calibration data from your capture setup.
