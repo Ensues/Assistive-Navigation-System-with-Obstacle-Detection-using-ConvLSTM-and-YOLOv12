@@ -6,17 +6,19 @@ Shows how data moves through eluSEEdate from capture to deployment.
 ## Lineage map
 ```mermaid
 flowchart TD
-    A[Raw road videos] --> B[Rescale and segment]
-    B --> C[Monocular visual odometry labeling]
-    C --> D[Outlier removal and balancing]
-    D --> E[Clean to 128x128 at 10 FPS]
-    E --> F[Augment clips]
-    F --> G[Train ConvLSTM]
-    G --> H[ConvLSTM weights]
-    H --> I[Mobile export and packaging]
+    A[Raw walking videos] --> B[Data Preparation: rescale and segment]
+    B --> C[Data Preparation: visual odometry labeling]
+    C --> D[Data Preparation: outlier removal and balancing]
+    D --> E[Data Preparation: clean to 128x128 at 10 FPS]
+    E --> F[Data Preparation: augment clips]
 
-    A --> J[YOLOv12 training and export]
-    J --> K[Detection model artifacts]
+    F --> G[ConvLSTM Results: train model]
+    G --> H[ConvLSTM Results: weights and metrics]
+    H --> I[Mobile App: package model artifacts]
+    I --> J[Mobile App: on-device inference]
+
+    A --> K[YOLOv12 Results: train and export]
+    K --> L[YOLOv12 Results: detection artifacts]
 ```
 
 ## Inputs and outputs

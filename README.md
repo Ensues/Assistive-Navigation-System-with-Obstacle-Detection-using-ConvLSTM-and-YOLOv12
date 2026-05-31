@@ -8,6 +8,9 @@
 ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-Mobile%20Inference-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLOv12-Object%20Detection-111111?style=for-the-badge&logo=github&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-Mobile%20App-000020?style=for-the-badge&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-Mobile%20UI-61DAFB?style=for-the-badge&logo=react&logoColor=0A0A0A)
+![TypeScript](https://img.shields.io/badge/TypeScript-App%20Code-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Tooling-339933?style=for-the-badge&logo=node.js&logoColor=white)
 
 ## Overview
 eluSEEdate combines data labeling, object detection, turn prediction, and mobile deployment into a single, unified codebase for assistive navigation.

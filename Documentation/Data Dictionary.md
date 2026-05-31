@@ -9,7 +9,7 @@ Provide a single reference for data objects, their locations, and intended use.
 ## Data assets
 
 ### Raw capture data
-- Name: Raw road videos
+- Name: Raw walking videos
 - Location: Data capture folders outside the repo or staging locations
 - Format: MP4 or compatible video format
 - Purpose: Source footage for labeling and training
@@ -74,6 +74,18 @@ Provide a single reference for data objects, their locations, and intended use.
 - Location: Mobile App folder (assets/model when present)
 - Format: TFLite, ONNX
 - Purpose: On-device inference
+
+### Mobile app configuration
+- Name: Expo app configuration
+- Location: Mobile App/app.json
+- Format: JSON
+- Purpose: App metadata, build settings, and plugins
+
+### Mobile app source
+- Name: App entry point and services
+- Location: Mobile App/App.tsx and Mobile App/src
+- Format: TypeScript
+- Purpose: Camera capture, preprocessing, and inference UI
 
 ## Related docs
 - [README.md](../README.md)
